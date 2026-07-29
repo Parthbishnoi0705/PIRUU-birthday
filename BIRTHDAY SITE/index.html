@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A private romantic birthday surprise." />
+  <title>Private Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="profile-locked">
+  <div class="loader" id="loader" aria-label="Loading birthday surprise">
+    <div class="netflix-mark">PRIVATE</div>
+    <div class="loader-ring"></div>
+    <div class="scan-copy">
+      <p class="scan-status" id="scanStatus">Initiating private profile...</p>
+      <div class="scan-bar"><span id="scanBar"></span></div>
+    </div>
+  </div>
+
+  <section class="profile-gate" id="profileGate" aria-label="Private profile login">
+    <div class="profile-topline">Identity verified</div>
+    <div class="profile-card">
+      <p class="profile-kicker">One perfect match found</p>
+      <button class="profile-avatar" id="profileLogin" type="button" aria-label="Open verified profile">
+        <img src="images/photo-25.jpeg" alt="Verified profile photo" />
+      </button>
+      <h2>Verified</h2>
+      <p>A private birthday profile is ready. Tap to unlock the surprise.</p>
+      <button class="button primary" id="profileLoginButton" type="button">Open surprise</button>
+    </div>
+  </section>
+
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="soft-glow glow-one" aria-hidden="true"></div>
+  <div class="soft-glow glow-two" aria-hidden="true"></div>
+
+  <header class="site-nav" aria-label="Primary navigation">
+    <a class="brand" href="#hero">P + You</a>
+    <nav>
+      <a href="#letter">Letter</a>
+      <a href="#gallery">Photos</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#dreams">Dreams</a>
+      <a href="#surprise">Surprise</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Identity unlocked</p>
+        <h1>Happy Birthday, Priyanshi</h1>
+        <p class="hero-heart" aria-hidden="true">&#10084;&#65039;</p>
+        <p class="typewriter" id="typewriter" aria-live="polite"></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#letter">Read my letter</a>
+          <button class="button ghost" id="startJourney" type="button">Begin our story</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Open letter</p>
+        <h2>My Dearest Piruu, this is for you.</h2>
+      </div>
+      <article class="glass-panel love-letter reveal">
+        <p>My Dearest Piruu,</p>
+        <p>
+          If words could capture even a fraction of what you mean to me, I'd write forever. But some feelings
+          are too deep for language &mdash; they live in the spaces between our glances, in the warmth of your
+          hand in mine, in the quiet moments when the world fades and it's just us.
+        </p>
+        <p>
+          You are the most beautiful chapter of my story. Every day with you feels like a gift I never knew
+          I was waiting for. Your smile has the power to turn my worst days into my best ones. Your laugh is
+          the soundtrack of my happiness.
+        </p>
+        <p>
+          I love the way you see the world &mdash; with wonder, with kindness, with a heart so pure it makes
+          me believe in magic again. I love who I become when I'm with you: softer, braver, more alive.
+        </p>
+        <p>
+          On this special day, I want you to know that you are cherished beyond measure. You are my favourite
+          person, my safe place, my home. The universe searched through 8 billion souls and found you &mdash;
+          and I will be forever grateful it did.
+        </p>
+        <p>
+          Happy Birthday, my beautiful Piruu. May this year bring you as much joy as you bring to my life
+          every single day.
+        </p>
+        <p>Forever yours,<br />With all my love &#10084;&#65039;</p>
+      </article>
+    </section>
+
+    <section class="section love-section" id="love">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Things I love about you</p>
+        <h2>Small reasons. Big feelings.</h2>
+      </div>
+      <div class="love-grid">
+        <article class="love-card reveal"><span>01</span><h3>Your kindness</h3><p>You make people feel safe, seen, and gently understood.</p></article>
+        <article class="love-card reveal"><span>02</span><h3>Your smile</h3><p>It still has the unfair ability to reset my whole day.</p></article>
+        <article class="love-card reveal"><span>03</span><h3>Your strength</h3><p>You keep growing with so much grace, even when life asks a lot.</p></article>
+        <article class="love-card reveal"><span>04</span><h3>Your heart</h3><p>You love deeply, honestly, and in a way that feels rare.</p></article>
+        <article class="love-card reveal"><span>05</span><h3>Your dreams</h3><p>I love the way your eyes change when you talk about the future.</p></article>
+        <article class="love-card reveal"><span>06</span><h3>Us</h3><p>Every version of my favorite memory somehow has you in it.</p></article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Our journey</p>
+        <h2>To My Priyanshi &#10084;&#65039;</h2>
+      </div>
+      <article class="glass-panel journey-letter reveal">
+        <p>Four years.</p>
+        <p>
+          Just writing that feels unreal, because somehow time flew by while every memory with you became a
+          part of who I am.
+        </p>
+        <p>
+          You are not just my girlfriend &mdash; you are my safest place, my biggest comfort, and the person
+          I want beside me in every chapter of my life. When people ask me what I love about you, it's never
+          just one thing. It's your smile that makes even my worst days feel lighter. It's your laugh that I
+          could listen to forever. It's the way you care, the way you understand me even when I don't know how
+          to explain myself. It's your kindness, your patience, your little habits that only I notice, and the
+          way you make ordinary moments feel so special.
+        </p>
+        <p>
+          With you, love has never been about grand gestures. It's in the late-night conversations, the random
+          "Have you eaten?" texts, the silly arguments that end in laughter, the calls that never seem long
+          enough, and the feeling that no matter how difficult life gets, I have someone worth fighting for.
+        </p>
+        <p>
+          Sometimes I sit and imagine our future together. I imagine holding your hand while we walk along
+          beautiful beaches, watching the sunset paint the sky in colours we can't describe. I imagine us
+          taking countless pictures together, laughing because one of us blinked, collecting seashells, writing
+          our names in the sand, and promising that no matter where life takes us, we'll always find our way
+          back to each other.
+        </p>
+      </article>
+      <div class="timeline">
+        <article class="timeline-item reveal"><time>Year 1</time><h3>The beginning</h3><p>That first chapter where every conversation felt new, exciting, and impossible to end.</p></article>
+        <article class="timeline-item reveal"><time>Year 2</time><h3>Growing closer</h3><p>We learned each other's rhythms, little habits, favorite comforts, and quiet needs.</p></article>
+        <article class="timeline-item reveal"><time>Year 3</time><h3>Choosing us</h3><p>Through busy days and tender moments, we kept showing up for the love we were building.</p></article>
+        <article class="timeline-item reveal"><time>Year 4</time><h3>Still my favorite</h3><p>Four years later, loving you feels familiar, magical, and brand new all at once.</p></article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Our gallery</p>
+        <h2>All these little frames became part of us.</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card reveal"><img src="images/photo-01.jpeg" alt="A sweet school memory together" /><figcaption>Where care looked effortless</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-02.jpeg" alt="Mirror selfie together" /><figcaption>Mirror moments</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-03.jpeg" alt="Playful mirror memory" /><figcaption>Our silly comfort</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-04.jpeg" alt="Smiling couple selfie" /><figcaption>That favorite smile</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-05.jpeg" alt="Priyanshi smiling with a flower in her hair" /><figcaption>Softest smile</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-06.jpeg" alt="Cafe date selfie" /><figcaption>Little dates</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-07.jpeg" alt="Priyanshi kissing cheek in a selfie" /><figcaption>Tiny forever</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-08.jpeg" alt="Priyanshi smiling outdoors" /><figcaption>Her kind heart</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-09.jpeg" alt="Playful mirror photo together" /><figcaption>Joy in the room</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-10.jpeg" alt="Priyanshi holding flowers" /><figcaption>Flowers for you</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-11.jpeg" alt="Couple embracing on a balcony" /><figcaption>Held close</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-12.jpeg" alt="Priyanshi smiling under green leaves" /><figcaption>Sunlit peace</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-13.jpeg" alt="Vintage-style couple photo" /><figcaption>Movie-frame us</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-14.jpeg" alt="Bouquet surprise moment" /><figcaption>A sweet surprise</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-15.jpeg" alt="Priyanshi holding a bouquet" /><figcaption>Your happy glow</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-16.jpeg" alt="Mirror selfie before going out" /><figcaption>Ready together</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-17.jpeg" alt="Priyanshi sitting by a red wall" /><figcaption>Beautiful you</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-18.jpeg" alt="Priyanshi in a cozy cafe" /><figcaption>Sweet little world</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-19.jpeg" alt="Elevator selfie with flowers" /><figcaption>Looking at you</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-20.jpeg" alt="Priyanshi portrait with playful stickers" /><figcaption>Adorable always</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-21.jpeg" alt="Happy selfie together with flowers" /><figcaption>Us, laughing</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-22.jpeg" alt="Couple in a flower garden" /><figcaption>Garden day</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-23.jpeg" alt="Couple sharing a tender garden moment" /><figcaption>Gentle love</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-24.jpeg" alt="Couple standing together at The Bridge" /><figcaption>Fancy us</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-25.jpeg" alt="Priyanshi portrait" /><figcaption>My favourite person</figcaption></figure>
+        <figure class="gallery-card reveal"><img src="images/photo-26.jpeg" alt="Couple standing together at The Bridge" /><figcaption>Always beside you</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section dreams-section" id="dreams">
+      <div class="section-heading reveal">
+        <p class="eyebrow">My dreams with you</p>
+        <h2>Every version of my future has you in it.</h2>
+      </div>
+      <article class="glass-panel dreams-letter reveal">
+        <p>
+          I dream about travelling the world with you &mdash; not because of the places, but because every
+          place becomes beautiful if you're there. Whether it's a quiet beach, a mountain view, a little cafe,
+          or simply sitting beside each other doing nothing, I'd choose those moments with you over anything else.
+        </p>
+        <p>
+          And yes... I dream about something that might sound small to others but means so much to me &mdash;
+          taking you to a BTS concert one day. I want to stand beside you in a stadium full of ARMY bombs,
+          watch your eyes light up when your favourite members walk onto the stage, sing every song with you,
+          scream the lyrics together, and look at you in that moment knowing I helped make one of your biggest
+          dreams come true. I don't want to just hear you talk about that happiness &mdash; I want to see it
+          with my own eyes.
+        </p>
+        <p>
+          I don't know what life has planned for us. There will be challenges, distance, misunderstandings, and
+          days when everything feels difficult. But if there's one thing I know with complete certainty, it's this:
+          I want every version of my future to have you in it.
+        </p>
+        <p>
+          I want to celebrate your victories, hold your hand through your hardest days, wipe your tears before
+          they fall, make you laugh when you're upset, annoy you just enough to hear you say, "You're impossible,"
+          and grow old knowing I spent my life loving my favourite person.
+        </p>
+        <p>
+          Thank you for these four beautiful years. Thank you for choosing me every day. You are my peace after
+          chaos, my happiness after sadness, and my home no matter how far apart we are.
+        </p>
+        <p>
+          If I had to choose again, in every lifetime, in every universe, through every beginning and every ending...
+          I would still choose you. Always you.
+        </p>
+        <p>I love you more than words will ever be able to explain, Priyanshi. &#10084;&#65039;</p>
+      </article>
+      <div class="dream-grid">
+        <article class="dream-card reveal beach"><span>01</span><h3>Beach sunsets</h3><p>Golden skies, salty air, and your hand in mine as the day turns pink.</p></article>
+        <article class="dream-card reveal travel"><span>02</span><h3>Travelling together</h3><p>New cities, window seats, messy itineraries, and stories only we will understand.</p></article>
+        <article class="dream-card reveal concert"><span>03</span><h3>BTS concert together</h3><p>Lights everywhere, music in our chests, and us singing like the moment is infinite.</p></article>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Interactive memories</p>
+        <h2>Tap a memory and let it bloom.</h2>
+      </div>
+      <div class="memory-board" id="memoryBoard">
+        <button class="memory-chip" type="button" data-memory="Your laugh is still my favorite notification.">Your laugh</button>
+        <button class="memory-chip" type="button" data-memory="Every long conversation with you becomes a place I want to stay.">Late talks</button>
+        <button class="memory-chip" type="button" data-memory="I love the version of me that exists around you.">Us together</button>
+        <button class="memory-chip" type="button" data-memory="Four years in, and I still get excited to tell you everything.">Everyday magic</button>
+      </div>
+      <div class="memory-display glass-panel reveal" id="memoryDisplay">Choose a memory.</div>
+    </section>
+
+    <section class="section surprise-section" id="surprise">
+      <div class="surprise-card glass-panel reveal">
+        <p class="eyebrow">One last thing</p>
+        <h2>Ready for your surprise?</h2>
+        <button class="button primary" id="surpriseButton" type="button">Open it</button>
+        <p class="forever-message" id="foreverMessage">I'll choose you in every lifetime.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
